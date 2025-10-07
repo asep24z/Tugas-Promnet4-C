@@ -5,13 +5,31 @@ body{
 .navbar-container{
     display: flex;
     background-color:white;
+    justify-content: space-between;
     padding: 10px 50px;
-    justify-content: center;
+    box-shadow: 0 8px 8px rgba(4, 0, 0, 0.4);
     
+}
+.brand-center h1 {
+  color: darkmagenta;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin: 0;
 }
 
 .brand-logo img{
     height: 70px;
+}
+
+.logokanan {
+  display: flex;
+  gap: 20px; 
+}
+
+.logokanan img {
+    height: 80px;
 }
 
 .title {
@@ -35,10 +53,6 @@ body{
     border: 5px solid #F5F5F5;
 }
 
-.fungsi {
-    text-align: center;
-}
-
 .jf {
     background-color: darkmagenta;
     padding: 3px;
@@ -53,6 +67,7 @@ body{
     font-size: 20px;
     border: 5px solid white;
     width: 70%;
+     margin: 20px auto;
 }
 
 .perintah:hover {
@@ -64,3 +79,37 @@ body{
     transform: translateY(-6px);
     box-shadow: 0 8px 20px var(--shadow);
 }
+
+h2 {
+    background-color: darkmagenta;
+    padding: 3px;
+    border: 5px solid white;
+    border-radius: 10px;
+    width: 40%;
+    height: 60%;
+    text-align: center;
+    color: aliceblue;
+    text-align: center;
+    margin: 20px auto;
+}
+
+h2:hover:hover {
+  color: plum;             
+  cursor: pointer;             
+}
+
+.footer {
+  background-color: darkmagenta;       
+  color: white;                        
+  text-align: center;                  
+  padding: 20px 10px;                  
+  margin-top: 40px;                   
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.3); 
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.footer p {
+  margin: 5px 0; 
+}
+
